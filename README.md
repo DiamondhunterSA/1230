@@ -37,4 +37,3 @@ resource/
 
 - MATLAB R202x 或更高版本（支持 App Designer）。
 
-欢迎浏览源代码并进行自定义扩展！
